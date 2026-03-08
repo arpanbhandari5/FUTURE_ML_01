@@ -1,0 +1,25 @@
+# Python cache / compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Generated artifacts
+historical_vs_prediction.png
+future_forecast.png
+daily_sales_with_ma7.png
+monthly_total_sales.png
+daily_sales_distribution.png
+forecast_report.txt
+
